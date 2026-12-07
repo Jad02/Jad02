@@ -44,6 +44,16 @@ Developed a wearable sensing system using fabric-embedded acoustic waveguides fo
 
 ---
 
+### Fly-Brain-Inspired Disaster Navigation
+
+Built a multisensory rescue-navigation simulator and camera-guided Bittle demo.
+The Flydeck environment models obstacle-distance rays, a stereo help call,
+target odor, and hazard exposure, and provides repeatable policy evaluation.
+
+[Explore Project]((https://github.com/Jad02/Disaster-Navigation-Fly)) · [Watch the demo](YOUTUBE_URL)
+
+---
+
 ### 🦴 Expandable Spinal Implant
 **Medical Devices | Mechanical Design | FEA | Additive Manufacturing**
 
