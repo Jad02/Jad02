@@ -52,7 +52,7 @@ target odor, and hazard exposure, and provides repeatable policy evaluation.
 
 [Explore Project](https://github.com/Jad02/Disaster-Navigation-Fly) · [Watch the demo](YOUTUBE_URL)
 
-**Award:** 2nd place at the Fly Brain & Tiny Machines hackathon.
+**Award:** 2nd place at the Fly Brain & Tiny Machines [hackathon](https://neuraffica.com/flydeck).
 
 ---
 
